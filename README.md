@@ -8,7 +8,7 @@ Rendered Rmd: **typical-usage/Typical_usage.html**
 
 This document reproduces the following vignette of `mlr3torchAUM`: https://github.com/tdhock/mlr3torchAUM/blob/main/vignettes/Typical_usage.Rmd
 
-## 2. Blog Reproduction
+## 2. Blog reproduction
 
 Rendered Rmd: **blog-reproduction/re_run_blog.html**
 
